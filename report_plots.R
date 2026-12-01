@@ -4,7 +4,7 @@
 # After:  biomass.png, f_mortality.png (report)
 
 library(icesTAF)
-library(areaplot)
+taf.library(areaplot)
 
 mkdir("report")
 
